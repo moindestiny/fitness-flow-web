@@ -114,7 +114,7 @@ export const Pricing: React.FC = () => {
       {selectedPlan && (
         <div className="fixed inset-0 z-[60] flex items-center justify-center p-4">
           <div 
-            className="absolute inset-0 bg-black/90 backdrop-blur-md"
+            className="absolute inset-0 bg-black/05 backdrop-blur-md"
             onClick={handleClose}
           ></div>
           

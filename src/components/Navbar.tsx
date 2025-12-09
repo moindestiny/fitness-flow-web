@@ -28,6 +28,7 @@ export const Navbar: React.FC = () => {
     { name: 'Classes', path: '/classes' },
     { name: 'Trainers', path: '/trainers' },
     { name: 'Gallery', path: '/gallery' },
+    { name: 'Contact', path: '/contact' },
   ];
 
   return (

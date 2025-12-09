@@ -3,6 +3,7 @@ import { Oswald, Roboto } from "next/font/google";
 import "./globals.css";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
+import JoinCTA from "@/components/JoinCTA";
 
 const oswald = Oswald({ 
   subsets: ["latin"], 
@@ -33,6 +34,7 @@ export default function RootLayout({
         <main className="min-h-screen">
           {children}
         </main>
+        <JoinCTA />
         <Footer />
       </body>
     </html>
